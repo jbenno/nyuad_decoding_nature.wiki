@@ -1,0 +1,1 @@
+[Cellular Automata Rule 30 Prize](https://writings.stephenwolfram.com/2019/10/announcing-the-rule-30-prizes/)
