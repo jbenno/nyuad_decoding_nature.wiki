@@ -16,7 +16,7 @@ This is a production-based course that involves programming work both inside and
 > Archimedes will be remembered when Aeschylus is forgotten, because languages die and mathematical ideas do not.  
 > Godfrey Harold Hardy
 
-Readings:
+### Readings:
 - Shiffmann, Daniel. The Nature of Code, 2019. https://natureofcode.com/book/.
 - Flake, Gary William. The Computational Beauty of Nature: Computer Explorations of Fractals, Chaos, Complex Systems, and Adaptation. Reprint edition. Cambridge, Mass.: A Bradford Book, 2000.
 
@@ -51,3 +51,7 @@ Readings:
 - Pattern recognition
 
 #### Week 12 to 14 - [Final Project]
+
+### Archive of previous courses of 'Decoding Nature'
+- [Fall 2019](https://github.com/jbenno/nyuad_decoding_nature/blob/2019/README.md)
+- [Fall 2018](http://decodingnature.nyuadim.com/syllabus/)
