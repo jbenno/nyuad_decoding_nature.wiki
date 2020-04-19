@@ -1,7 +1,7 @@
 ## Assignments
-- The week by week assignments as well as signed talks and presentations can be found in this spreadsheet: https://docs.google.com/spreadsheets/d/1StQtCHebt9N1iYmgUWk6Biaq2L8wvsXgRbSctaSprfc/edit?usp=sharing
+- The week by week assignments as well as signed talks and presentations can be found in this spreadsheet: https://docs.google.com/spreadsheets/d/1LVPk7OmhUpddOixnL7hCac3oQGZJfU2UoV2SM9Q5IcE/edit?usp=sharing
 - Please send me your writing or other materials via email. Links are fine, too.
-- It helps if you put [Politics of Code] in front of the email subject.
+- It helps if you put [Decoding Nature] in front of the email subject.
 
 ## Critical Work and Documentation
 ### Notes
