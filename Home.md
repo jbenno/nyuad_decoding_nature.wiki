@@ -2,7 +2,7 @@
 ### NYU Abu Dhabi, Interactive Media
 ### Fall 2020, IM-UH 2318
 #### Joerg Blumtritt
-[Additional information on assignments, grading, administrative matters]
+[Additional information on assignments, grading, administrative matters](https://github.com/jbenno/nyuad_decoding_nature/wiki/Additional-Information)
 
 > Beauty is the first test: there is no permanent place in this world for ugly mathematics.  
 > Godfrey Harold Hardy
@@ -23,13 +23,13 @@ This is a production-based course that involves programming work both inside and
 ## Schedule
 
 ### Part I: Mechanics
-#### Week 1 - [Introduction]
+#### Week 1 - [Introduction](https://github.com/jbenno/nyuad_decoding_nature/wiki/01)
 - Generative art and a few words on interactive web pages
 
-#### Week 2 - [Forces and Laws of Motion]
+#### Week 2 - [Forces and Laws of Motion](https://github.com/jbenno/nyuad_decoding_nature/wiki/02)
 - Basics of movement (physical and on the screen)
 
-#### Week 3 - [Oscillation]
+#### Week 3 - [Oscillation](https://github.com/jbenno/nyuad_decoding_nature/wiki/03)
 - Waves and cycles 
 
 ### Part II: Complexity
