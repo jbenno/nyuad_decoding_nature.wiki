@@ -33,7 +33,7 @@ This is a production-based course that involves programming work both inside and
 - Waves and cycles 
 
 ### Part II: Complexity
-#### Week 4 and 5 - [Particle Systems]((https://github.com/jbenno/nyuad_decoding_nature/wiki/04) and Autonomous Agents](https://github.com/jbenno/nyuad_decoding_nature/wiki/05)
+#### Week 4 and 5 - [Particle Systems](https://github.com/jbenno/nyuad_decoding_nature/wiki/04) and [Autonomous Agents](https://github.com/jbenno/nyuad_decoding_nature/wiki/05)
 - Emergent behavior
 - Targeted movements
 
@@ -46,7 +46,7 @@ This is a production-based course that involves programming work both inside and
 - Generative complexity cont.
 - Simulation
 
-#### Week 10 and 11 [Machine Learning](https://github.com/jbenno/nyuad_decoding_nature/wiki/10) and Neural Networks](https://github.com/jbenno/nyuad_decoding_nature/wiki/11)
+#### Week 10 and 11 [Machine Learning](https://github.com/jbenno/nyuad_decoding_nature/wiki/10) and [Neural Networks](https://github.com/jbenno/nyuad_decoding_nature/wiki/11)
 - Genetic algorithms
 - Pattern recognition
 
