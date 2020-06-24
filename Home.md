@@ -38,12 +38,13 @@ This is a production-based course that involves programming work both inside and
 - Targeted movements
 
 #### Week 6 and 7 - [Fractals](https://github.com/jbenno/nyuad_decoding_nature/wiki/06)
-- Generative complexity
+- Complex numbers
+- Generative complexity in patterns
 
 *Fall break*
 
 #### Week 8 and 9 - [Cellular Automata](https://github.com/jbenno/nyuad_decoding_nature/wiki/08)
-- Generative complexity cont.
+- Generative complexity in dynamics
 - Simulation
 
 #### Week 10 and 11 [Machine Learning](https://github.com/jbenno/nyuad_decoding_nature/wiki/10) and [Neural Networks](https://github.com/jbenno/nyuad_decoding_nature/wiki/11)
