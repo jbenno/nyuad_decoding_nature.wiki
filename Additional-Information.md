@@ -5,11 +5,9 @@
   
 Credit Hours: 4  
 Prerequisites: IM-UH 1010, IM-UH 2310, or CS-UH 1001  
-Time:  Monday 13:15 - 14:30 and Wednesday 11:50 - 14:30  
-Arts Center (C3-153) Loc: Abu Dhabi  
-Classroom: Arts Center C3 153   
-Office Hours: Tuesdays by appointment  
-Office: C3 163  
+Time:  see https://docs.google.com/spreadsheets/d/1LVPk7OmhUpddOixnL7hCac3oQGZJfU2UoV2SM9Q5IcE/edit?usp=sharing
+
+__The lectures will be recorded and made available to students asynchronously. Student presentations and student lead lectures can also be submitted as recordings. For discussions and questions, we will use Zoom as well as the forum function in Classes so that everybody can participate independently from their connectivity and time zone.__
 
 ## Teaching and Learning Methodologies
 
