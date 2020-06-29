@@ -1,0 +1,59 @@
+- Adamson, Peter, ed. Interpreting Avicenna: Critical Essays. Interpreting. Cambridge: Cambridge University Press, 2013. https://doi.org/10.1017/CBO9781139047890.
+- Bailey, Jason. “The Tools of Generative Art, from Flash to Neural Networks.” ARTnews.Com (blog), January 8, 2020. https://www.artnews.com/art-in-america/features/generative-art-tools-flash-processing-neural-networks-1202674657/.
+- Belo, Catarina, and Catarina Belo. “THE CONCEPT OF ‘NATURE’ IN ARISTOTLE, AVICENNA AND AVERROES.” Kriterion: Revista de Filosofia 56, no. 131 (June 2015): 45–56. https://doi.org/10.1590/0100-512X2015n13103cb.
+- Bertschinger, Edmund. “Simulations of Structure Formation in the Universe.” Annual Review of Astronomy and Astrophysics 36, no. 1 (September 1, 1998): 599–654. https://doi.org/10.1146/annurev.astro.36.1.599.
+- Blumtritt, Joerg. “Our Pythagorean World.” Beautiful Data (blog), April 10, 2013. http://beautifuldata.net/2013/04/our-pythagorean-world/.
+- Braitenberg, Valentino. Vehicles: Experiments in Synthetic Psychology. 1st MIT Press pbk. ed. Cambridge, Mass.: MIT Press, 1986.
+- Broug, Eric. Islamic Geometric Patterns. Pap/Cdr edition. London: Thames & Hudson, 2008.
+- Caroll, Sean. The Biggest Ideas in the Universe, 2020. https://www.youtube.com/watch?v=HI09kat_GeI&list=PLrxfgDEc2NxZJcWcrxH3jyjUUrJlnoyzX.
+- Cen, Renyue. “Movie of AMR Galaxy Formation.” Accessed June 28, 2020. https://www.astro.princeton.edu/~cen/AMR_GalaxyFormation-2.mp4.
+- Cook, Matthew. “Universality in Elementary Cellular Automata.” Complex Systems 15 (2004): 1–40.
+- Critchlow, Keith. Islamic Patterns: An Analytical and Cosmological Approach. First Edition edition. London: W W Norton & Co Inc, 1984.
+- Cuthbert, Olivia. “Saudi Arabia Becomes First Country to Grant Citizenship to a Robot.” Arab News, October 25, 2017. https://www.arabnews.com/node/1183166/saudi-arabia.
+- Dewdney, A. K. “Computer Recreations, December 1984.” Scientific American. Accessed March 30, 2020. https://doi.org/10.1038/scientificamerican1284-14.
+- ———. “Exploring the Field of Genetic Algorithms. COMPUTER RECREATIONS.” Scientific American 253, no. 5 (1985): 21–33.
+- Dunn, Anthony. “Not Here, Not Now.” Kyoto Design Lab, KYOTO INSTITUTE OF TECHNOLOGY, April 1, 2015. https://www.youtube.com/watch?v=chBiMec7KtM&feature=youtu.be&t=1534.
+- Eagle, Antony. “Chance versus Randomness.” In The Stanford Encyclopedia of Philosophy, edited by Edward N. Zalta, Spring 2019. Metaphysics Research Lab, Stanford University, 2019. https://plato.stanford.edu/archives/spr2019/entries/chance-randomness/.
+- Evelyn. Edson. Medieval Views of the Cosmos. Oxford: Bodleian Library, University of Oxford, 2004.
+- Flake, Gary William. The Computational Beauty of Nature: Computer Explorations of Fractals, Chaos, Complex Systems, and Adaptation. Reprint edition. Cambridge, Mass.: A Bradford Book, 2000.
+- Francis. Maddison. Science, Tools & Magic. Nasser D. Khalili Collection of Islamic Art. Nasser D. Khalili Collection of Islamic Art ; v. 12. London]: Nour Foundation, in association with Azimuth Editions and Oxford University Press, 1997.
+- Freeth, Tony. “DECODING AN Ancient Computer.” Scientific American 301, no. 6 (2009): 76–83.
+- George Saliba  author. Islamic Science and the Making of the European Renaissance. Transformations (M.I.T. Press). Cambridge, Mass.: MIT Press, 2007. http://proxy.library.nyu.edu/login?url=https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=3338641.
+- Gerdner, Martin. “Conway’s Game of Life: Scientific American, October 1970.” Scientific American 223 (October 1970): 120–23.
+- Giles, Jim. “What Kind of Science Is This?” Nature 417, no. 6886 (May 1, 2002): 216–18. https://doi.org/10.1038/417216a.
+- Grünbaum, Branko., and Geoffrey Colin Shephard. Tilings and Patterns. Second edition. Mineola, New York: Dover Publications, Inc, 2016.
+- Hegselmann, Rainer, Ulrich Mueller, and Klaus G. Troitzsch, eds. Modelling and Simulation in the Social Sciences from the Philosophy of Science Point of View. Dordrecht: Springer Netherlands, 1996. https://doi.org/10.1007/978-94-015-8686-3.
+- Hill, Christian. “Wa-Tor World.” Learning Scientific Programming with Python, October 3, 2017. https://scipython.com/blog/wa-tor-world/.
+- Holland, John H. “Genetic Algorithms.” Scientific American 267, no. 1 (1992): 66–73.
+- Howard R.  Turner. Science in Medieval Islam: An Illustrated Introduction. 1st ed. Austin: University of Texas Press, 1997. https://catalog.hathitrust.org/Record/003952328?signon=swle:urn:mace:incommon:nyu.edu.
+- Jiang, Bin. “Head/Tail Breaks for Visualization of City Structure and Dynamics.” Cities 43 (March 1, 2015): 69–77. https://doi.org/10.1016/j.cities.2014.11.013.
+- ———. “New Paradigm in Mapping: A Critique on Cartography and GIS,” January 17, 2019. https://doi.org/10.20944/preprints201901.0173.v1.
+- Kirk, Robert. “Sentience and Behaviour.” Mind LXXXIII, no. 329 (1974): 43–60. https://doi.org/10.1093/mind/LXXXIII.329.43.
+- ———. “Zombies.” In The Stanford Encyclopedia of Philosophy, edited by Edward N. Zalta, Spring 2019. Metaphysics Research Lab, Stanford University, 2019. https://plato.stanford.edu/archives/spr2019/entries/zombies/.
+- Lammer, Andreas. The Elements of Avicenna’s Physics: Greek Sources and Arabic Innovations. The Elements of Avicenna’s Physics. De Gruyter, 2018. https://www.degruyter.com/view/title/528958.
+- Linton, Oliver. Fractals. Wooden Books, 2019. https://woodenbooks.com/index.php?#!FRC.
+- Mallikarjuna, Ch, and K. Ramachandra Rao. “Cellular Automata Model for Heterogeneous Traffic.” Journal of Advanced Transportation 43, no. 3 (2009): 321–45. https://doi.org/10.1002/atr.5670430305.
+- Mandelbrot, Benoît B., and Nial Neger. “Fractal Geometry,” 2020. https://users.math.yale.edu/public_html/People/frame/Fractals/.
+- Marcus, Gary. “An Epidemic of AI Misinformation.” The Gradient, November 30, 2019. https://thegradient.pub/an-epidemic-of-ai-misinformation/.
+- McGinnis, Jon. “A Medieval Arabic Analysis of Motion at an Instant: The Avicennan Sources to the Forma Fluens / Fluxus Formae Debate.” The British Journal for the History of Science 39, no. 2 (June 2006): 189–205. https://doi.org/10.1017/S0007087406007941.
+- ———. “Avicenna’s Natural Philosophy.” In Interpreting Avicenna, edited by Peter Adamson, 71–90. Cambridge: Cambridge University Press, 2013. https://doi.org/10.1017/CBO9781139047890.005.
+- ———. “Ibn Sina’s Natural Philosophy.” In The Stanford Encyclopedia of Philosophy, edited by Edward N. Zalta, Winter 2018. Metaphysics Research Lab, Stanford University, 2018. https://plato.stanford.edu/archives/win2018/entries/ibn-sina-natural/.
+- Meyer, Nicholas. Genesis Sequence - Star Trek II: The Wrath of Khan, 1982. https://www.youtube.com/watch?v=GnziufszqSE&feature=youtu.be.
+- Mori, Masahiro, Karl F. MacDorman, and Norri Kageki. “The Uncanny Valley [From the Field].” IEEE Robotics Automation Magazine 19, no. 2 (June 2012): 98–100. https://doi.org/10.1109/MRA.2012.2192811.
+- Naumov, Lev. “Modelling with Cellular Automata: Problem Solving Environments and Multidimensional Applications,” n.d., 13.
+- Nowak, Andrzej, and Maciej Lewenstein. “Modeling Social Change with Cellular Automata.” In Modelling and Simulation in the Social Sciences from the Philosophy of Science Point of View, edited by Rainer Hegselmann, Ulrich Mueller, and Klaus G. Troitzsch, 249–85. Theory and Decision Library. Dordrecht: Springer Netherlands, 1996. https://doi.org/10.1007/978-94-015-8686-3_14.
+- Peitgen, Heinz-Otto, Hartmut Jürgens, and Dietmar Saupe. Chaos and Fractals: New Frontiers of Science. New York, NY: Springer New York, 1992. https://doi.org/10.1007/978-1-4757-4740-9.
+- Polger, Thomas. “Zombies.” Rome: Società Italiana Filosofia Analitica, n.d. http://host.uniroma3.it/progetti/kant/field/zombies.htm.
+- Prusinkiewicz, Przemyslaw, and Aristid Lindenmayer. The Algorithmic Beauty of Plants. The Virtual Laboratory. New York, NY: Springer New York, 1990. https://doi.org/10.1007/978-1-4613-8476-2.
+- Reeves, W. T. “Particle Systems—a Technique for Modeling a Class of Fuzzy Objects.” ACM Transactions on Graphics 2, no. 2 (April 1, 1983): 91–108. https://doi.org/10.1145/357318.357320.
+- Reynolds, Craig W. “Steering Behaviors For Autonomous Characters.” Proceedings of Game Developers Conference, 1999, 21.
+- Rogozhin, Yurii. “Small Universal Turing Machines.” Theoretical Computer Science 168, no. 2 (November 20, 1996): 215–40. https://doi.org/10.1016/S0304-3975(96)00077-1.
+- Rucker, Rudy. “The Wolfram Physics Project.” Rudy Rucker’s Blog (blog). Accessed April 24, 2020. http://www.rudyrucker.com/blog/2020/04/22/the-wolfram-physics-project/.
+- Saliba, George. Islamic Science and the Making of the European Renaissance. The MIT Press, 2007. https://doi.org/10.7551/mitpress/3981.001.0001.
+- Shiffmann, Daniel. The Nature of Code, 2019. https://natureofcode.com/book/.
+- Spinrad, Hyron. Galaxy Formation and Evolution. Springer-Praxis Books in Astrophysics and Astronomy. Berlin ; New York : Chichester, UK: Springer ; Published in association with Praxis Pub, 2005.
+- Suzuki, Yasuhiro, Katsushi Nakagawa, Takashi Sugiyama, Fuminori Akiba, Eric Maestri, Insil Choi, and Shinya Tsuchiya. Computational Aesthetics. SpringerBriefs in Applied Sciences and Technology. Tokyo: Springer Japan, 2019. https://doi.org/10.1007/978-4-431-56844-5.
+- The Newton Project, Rob Iliffe, and Scott Mandelbrote. “Books in Newton’s Library.” Accessed April 30, 2020. http://www.newtonproject.ox.ac.uk/his-library/books-in-newtons-library.
+- Waite, Elliot. Rule 30 and Game of Life. Python, 2020. https://github.com/elliotwaite/rule-30-and-game-of-life.
+- Wolfram, Stephen. A New Kind of Science. Stephen Wolfram, LLC, 2002. https://www.wolframscience.com/nks/.
+- ———. “Announcing the Rule 30 Prizes.” Stephen Wolfram Writings, October 1, 2019. https://writings.stephenwolfram.com/2019/10/announcing-the-rule-30-prizes/.
