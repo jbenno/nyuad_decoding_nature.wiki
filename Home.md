@@ -16,6 +16,8 @@ This is a production-based course that involves programming work both inside and
 > Archimedes will be remembered when Aeschylus is forgotten, because languages die and mathematical ideas do not.  
 > Godfrey Harold Hardy
 
+__The lectures will be recorded and made available to students asynchronously. Student presentations and student lead lectures can also be submitted as recordings. For discussions and questions, we will use Zoom as well as the forum function in Classes so that everybody can participate independently from their connectivity and time zone.__
+
 ### Readings:
 - Shiffmann, Daniel. The Nature of Code, 2019. https://natureofcode.com/book/.
 - Flake, Gary William. The Computational Beauty of Nature: Computer Explorations of Fractals, Chaos, Complex Systems, and Adaptation. Reprint edition. Cambridge, Mass.: A Bradford Book, 2000.
