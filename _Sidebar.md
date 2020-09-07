@@ -6,7 +6,7 @@
 [Material](https://github.com/jbenno/nyuad_decoding_nature/wiki/Material)  
 
 ## Assignments
-[Weekly scheduled assignments and talks](https://docs.google.com/spreadsheets/d/1LVPk7OmhUpddOixnL7hCac3oQGZJfU2UoV2SM9Q5IcE/edit?usp=sharing)
+[Weekly scheduled assignments and talks](https://docs.google.com/spreadsheets/d/14iXBcgGNulTlkNdsm-9vlTvKXebDdKNkWFhyPTBOvao/edit#gid=0)
 
 ## Contact and other Info
 ### Teaching
