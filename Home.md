@@ -1,6 +1,6 @@
 # Decoding Nature
 ### NYU Abu Dhabi, Interactive Media
-### Fall 2020, IM-UH 2318
+### Fall 2021, IM-UH 2318
 #### Joerg Blumtritt
 [Additional information on assignments, grading, administrative matters](https://github.com/jbenno/nyuad_decoding_nature/wiki/Additional-Information)
 
